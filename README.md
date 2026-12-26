@@ -59,14 +59,12 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohammadSohail0001&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadSohail0001&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=MohammadSohail0001&theme=tokyonight&hide_border=true&border_radius=10)
+[![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
 
 </div>
-
 ---
 
 ## 🐍 Watch the Snake Eat My Contributions
