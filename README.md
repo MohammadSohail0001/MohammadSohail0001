@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mohammed%20Sohail&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer%20%7C%20Python%20%7C%20AI&descAlignY=55&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Python+and+AI+Developer;Full-Stack+Web+Developer;Machine+Learning+%7C+NLP+%7C+REST+APIs;Django+%7C+FastAPI+%7C+Flask)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Python+and+AI+Developer;Full-Stack+Web+Developer;Machine+Learning+%7C+NLP+%7C+REST+APIs;Django+%7C+FastAPI+%7C+Flask;Building+real-world+projects+every+day)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-sohail-89993b389)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ig_.sohail_)
@@ -17,12 +17,16 @@
 
 ## 🚀 About Me
 
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-ff50543a-84ae-4152-96ac-327c28e313fc.gif" width="300" />
+
 - 🎓 **B.Tech in Computer Science & Engineering** — JNTUH *(2022–2026)*
 - 🏆 **A.I Specialist** — Certificate of Excellence, Full Stack Academy
 - 💻 Interested in **Python**, **Machine Learning**, **NLP**, **REST APIs**
 - 🌱 Currently learning **Full-Stack Web Development**
 - 📍 Based in **Hyderabad, India**
 - 📫 Reach me: **mdsohail8429@gmail.com**
+
+<br clear="right"/>
 
 ---
 
@@ -62,6 +66,22 @@
 ![GitHub Streak](https://streak-stats.demolab.com?user=MohammadSohail0001&theme=tokyonight&hide_border=true&border_radius=10)
 
 </div>
+
+---
+
+## 🐍 Watch the Snake Eat My Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadSohail0001/MohammadSohail0001/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohammadSohail0001/MohammadSohail0001/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating contributions animation" src="https://raw.githubusercontent.com/MohammadSohail0001/MohammadSohail0001/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
+
+## 🌆 3D Animated Contribution City
+
+![3D Contrib](https://raw.githubusercontent.com/MohammadSohail0001/MohammadSohail0001/main/profile-3d-contrib/profile-night-rainbow.svg)
 
 ---
 
