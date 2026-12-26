@@ -138,35 +138,3 @@ Real-time conversational chatbot built to parse and respond to user queries inte
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=MohammadSohail0001&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
-
----
-
-## 🐍 Contribution Snake Animation
-
-> Add this workflow file first: `.github/workflows/snake.yml`
-
-```yml
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: MohammadSohail0001
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
