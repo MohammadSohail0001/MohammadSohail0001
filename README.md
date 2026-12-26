@@ -59,11 +59,9 @@
 
 <div align="center">
 
-[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
+![GitHub Stats](https://YOUR-URL.vercel.app/api?username=MohammadSohail0001&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
 
-[![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
-[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohammadSohail0001&theme=tokyonight)](https://github.com/MohammadSohail0001)
-
+![Top Languages](https://YOUR-URL.vercel.app/api/top-langs/?username=MohammadSohail0001&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
 </div>
 ---
 
