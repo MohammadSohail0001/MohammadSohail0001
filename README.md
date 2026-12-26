@@ -59,9 +59,9 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats1-git-main-mohammadsohail0001s-projects.vercel.app/)
+![GitHub Stats](https://github-readme-stats1-git-main-mohammadsohail0001s-projects.vercel.app/api?username=MohammadSohail0001&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
 
-![Top Languages](https://github-readme-stats1-git-main-mohammadsohail0001s-projects.vercel.app/)
+![Top Languages](https://github-readme-stats1-git-main-mohammadsohail0001s-projects.vercel.app/api/top-langs?username=MohammadSohail0001&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
 </div>
 ---
 
